@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Что на самом деле говорят гости «Экспедиций в Торжок»</title>
+<style>
+:root {
+  --parchment: #faf6ef;
+  --parchment2: #f3ece1;
+  --brown: #a3804a;
+  --terracotta: #a1564a;
+  --teal: #5b7c8d;
+  --green: #6f9a7a;
+  --gold: #c9a227;
+  --ink: #3a342c;
+  --muted: #a39a8c;
+  --line: #e6dcc8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--parchment);
+  line-height: 1.6;
+}
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; }
+a { color: var(--terracotta); }
+
+.hero {
+  background: linear-gradient(135deg, #efe3cd 0%, #f6e8da 50%, #eee1d0 100%);
+  padding: 64px 24px 48px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.hero h1 {
+  font-size: 2.4rem;
+  margin: 0 0 12px;
+  color: #4a3a28;
+}
+.hero .subtitle {
+  font-size: 1.05rem;
+  color: #6b5d4a;
+  max-width: 700px;
+  margin: 0 auto 28px;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+.stat-badge {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-size: 0.92rem;
+  color: #6b5d4a;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.stat-badge b { color: var(--terracotta); font-size: 1.15rem; }
+.toc {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+}
+.toc a {
+  text-decoration: none;
+  color: #6b5d4a;
+  border-bottom: 1px dashed var(--brown);
+  padding-bottom: 2px;
+}
+.toc a:hover { color: var(--terracotta); }
+
+section { max-width: 980px; margin: 0 auto; padding: 56px 24px; }
+section.alt { background: var(--parchment2); max-width: 100%; }
+section.alt > .inner { max-width: 980px; margin: 0 auto; }
+section h2 {
+  font-size: 1.7rem;
+  margin: 0 0 6px;
+  color: #4a3a28;
+}
+section .lead {
+  color: #6b5d4a;
+  max-width: 720px;
+  margin: 0 0 32px;
+  font-size: 1rem;
+}
+
+.shift-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.shift-card {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.shift-card h3 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+}
+.shift-delta {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 6px 0 10px;
+}
+.shift-card p { font-size: 0.92rem; color: #5a4f40; margin: 10px 0 0; }
+.spark { width: 100%; height: auto; display: block; margin: 8px 0; }
+
+.driver-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+.driver-card {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  border-top: 4px solid var(--brown);
+}
+.driver-card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+.driver-card p.dtext { font-size: 0.92rem; color: #5a4f40; margin: 0 0 12px; }
+
+.quote {
+  background: #fbf3e6;
+  border-left: 3px solid var(--brown);
+  border-radius: 0 8px 8px 0;
+  padding: 10px 14px;
+  margin: 8px 0;
+  font-size: 0.88rem;
+}
+.quote p { margin: 0 0 6px; font-style: italic; color: #4a3a28; }
+.quote-big p { font-size: 1.05rem; }
+.qmeta { font-size: 0.74rem; color: var(--muted); letter-spacing: 0.02em; }
+
+.portrait-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+.portrait-col h3 { margin: 0 0 14px; font-size: 1.1rem; color: #4a3a28; }
+
+.rt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 22px;
+  margin-bottom: 28px;
+}
+.rt-card {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+.rt-card h4 { margin: 0 0 12px; font-size: 1rem; }
+.rtbar-row {
+  display: grid;
+  grid-template-columns: 110px 1fr 36px;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+  font-size: 0.82rem;
+}
+.rtbar-label { color: #6b5d4a; }
+.rtbar-track {
+  background: #efe6d6;
+  border-radius: 6px;
+  height: 10px;
+  overflow: hidden;
+}
+.rtbar-fill { height: 100%; border-radius: 6px; }
+.rtbar-val { text-align: right; color: #4a3a28; font-weight: 600; }
+.rt-note { font-size: 0.92rem; color: #5a4f40; max-width: 760px; }
+
+.cards-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.postcard {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px 20px;
+  position: relative;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+.postcard:before {
+  content: "“";
+  font-family: Georgia, serif;
+  font-size: 2.6rem;
+  color: var(--gold);
+  position: absolute;
+  top: 4px;
+  left: 12px;
+  opacity: 0.5;
+}
+.postcard p { margin: 18px 0 10px; font-style: italic; color: #4a3a28; font-size: 0.96rem; }
+
+.caution-group { margin-bottom: 28px; }
+.caution-group h3 { font-size: 1.05rem; margin: 0 0 12px; display: flex; align-items: center; gap: 10px; }
+.dot {
+  display: inline-block;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.caution-red .dot { background: var(--terracotta); }
+.caution-green .dot { background: var(--green); }
+.caution-amber .dot { background: var(--gold); }
+.caution-grey .dot { background: var(--muted); }
+.caution-item {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 8px 0 8px 22px;
+}
+.caution-item .citem-name { font-weight: 700; font-size: 0.92rem; color: #4a3a28; margin-bottom: 4px; }
+.caution-item .citem-text { font-size: 0.9rem; color: #5a4f40; }
+
+footer {
+  text-align: center;
+  padding: 40px 24px 60px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+footer a { color: var(--brown); text-decoration: none; border-bottom: 1px dashed var(--brown); }
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.7rem; }
+  .rtbar-row { grid-template-columns: 86px 1fr 30px; }
+}
+
+@media print {
+  @page { size: A4; margin: 14mm 12mm; }
+  .postcard, .caution-item, .quote, .rtbar-row {
+    break-inside: avoid;
+  }
+  .driver-card, .rt-card, .shift-card { break-inside: auto; }
+  .driver-card h3, .rt-card h4, .shift-card h3, .caution-group h3 { break-after: avoid; }
+  .driver-grid, .rt-grid, .shift-grid, .portrait-grid, .cards-row {
+    display: block;
+  }
+  .driver-card, .rt-card, .shift-card, .postcard {
+    margin-bottom: 14px;
+  }
+  section { padding: 22px 0; }
+  section.alt > .inner { padding: 22px 0; }
+  .hero { padding: 28px 16px 20px; }
+  .hero .stats, .hero .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Что на самом деле говорят гости «Экспедиций в Торжок»</h1>
+  <p class="subtitle">Прочитали и разметили вручную почти 500 отзывов из ~3000, собранных за 2019–2025 годы. Не опрос, не фокус-группа — то, что гости писали сами, своими словами, когда их никто не подталкивал.</p>
+  <div class="stats">
+    <div class="stat-badge"><b>2973</b> отзывов в архиве</div>
+    <div class="stat-badge"><b>488</b> размечено вручную</div>
+    <div class="stat-badge"><b>2019–2025</b>, три волны: до пандемии, восстановление, свежий слой</div>
+  </div>
+  <div class="toc">
+    <a href="#shift">Главные сдвиги</a>
+    <a href="#drivers">Что трогает сейчас</a>
+    <a href="#portrait">Портрет гостя</a>
+    <a href="#routes">Маршруты</a>
+    <a href="#rare">Редкие находки</a>
+    <a href="#caution">На что смотреть аккуратнее</a>
+  </div>
+</div>
+
+<section id="shift">
+  <h2>Главные сдвиги за пять лет</h2>
+  <p class="lead">Три темы выросли сильнее всего — и две из них почти с нуля. Числа — доля отзывов из каждой эпохи (2019-21 / 2022-23 / 2024-25), где гость сам, без подсказки, упомянул эту тему.</p>
+  <div class="shift-grid"><div class="shift-card"><h3>D2 · Встреча с подлинными людьми</h3><div class="shift-delta" style="color:#a3804a">30 → 51</div><svg viewBox="0 0 320 110" class="spark" preserveAspectRatio="none"><path d="M26.0,48.1 L160.0,33.2 L294.0,20.0 L294.0,94 L26.0,94 Z" fill="#a3804a22" stroke="none"/><path d="M26.0,48.1 L160.0,33.2 L294.0,20.0" fill="none" stroke="#a3804a" stroke-width="2.5"/><circle cx="26.0" cy="48.1" r="3.5" fill="#a3804a"/><circle cx="160.0" cy="33.2" r="3.5" fill="#a3804a"/><circle cx="294.0" cy="20.0" r="3.5" fill="#a3804a"/><text x="26.0" y="39.1" font-size="12" text-anchor="middle" fill="#a3804a" font-weight="700">30</text><text x="160.0" y="24.2" font-size="12" text-anchor="middle" fill="#a3804a" font-weight="700">41</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#a3804a" font-weight="700">51</text><text x="26.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p>доля отзывов с этой темой, на 100 отзывов в каждой эпохе</p></div><div class="shift-card"><h3>D1 · Познавательная жадность</h3><div class="shift-delta" style="color:#5b7c8d">5 → 28</div><svg viewBox="0 0 320 110" class="spark" preserveAspectRatio="none"><path d="M26.0,77.1 L160.0,31.3 L294.0,20.0 L294.0,94 L26.0,94 Z" fill="#5b7c8d22" stroke="none"/><path d="M26.0,77.1 L160.0,31.3 L294.0,20.0" fill="none" stroke="#5b7c8d" stroke-width="2.5"/><circle cx="26.0" cy="77.1" r="3.5" fill="#5b7c8d"/><circle cx="160.0" cy="31.3" r="3.5" fill="#5b7c8d"/><circle cx="294.0" cy="20.0" r="3.5" fill="#5b7c8d"/><text x="26.0" y="68.1" font-size="12" text-anchor="middle" fill="#5b7c8d" font-weight="700">5</text><text x="160.0" y="22.3" font-size="12" text-anchor="middle" fill="#5b7c8d" font-weight="700">24</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#5b7c8d" font-weight="700">28</text><text x="26.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p>доля отзывов с этой темой, на 100 отзывов в каждой эпохе</p></div><div class="shift-card"><h3>D6 · Доверие, забота, безопасность</h3><div class="shift-delta" style="color:#6f9a7a">5 → 20</div><svg viewBox="0 0 320 110" class="spark" preserveAspectRatio="none"><path d="M26.0,71.9 L160.0,44.3 L294.0,20.0 L294.0,94 L26.0,94 Z" fill="#6f9a7a22" stroke="none"/><path d="M26.0,71.9 L160.0,44.3 L294.0,20.0" fill="none" stroke="#6f9a7a" stroke-width="2.5"/><circle cx="26.0" cy="71.9" r="3.5" fill="#6f9a7a"/><circle cx="160.0" cy="44.3" r="3.5" fill="#6f9a7a"/><circle cx="294.0" cy="20.0" r="3.5" fill="#6f9a7a"/><text x="26.0" y="62.9" font-size="12" text-anchor="middle" fill="#6f9a7a" font-weight="700">5</text><text x="160.0" y="35.3" font-size="12" text-anchor="middle" fill="#6f9a7a" font-weight="700">13</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#6f9a7a" font-weight="700">20</text><text x="26.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="106" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p>доля отзывов с этой темой, на 100 отзывов в каждой эпохе</p></div></div>
+</section>
+
+<section id="drivers" class="alt"><div class="inner">
+  <h2>Что трогает гостей сейчас</h2>
+  <p class="lead">Девять эмоциональных линий, которые гости проводят сами в свободном тексте отзыва — от самой массовой до самой редкой и неожиданной.</p>
+  <div class="driver-grid"><div class="driver-card" style="border-top-color:#a3804a"><h3>D2 · Встреча с подлинными людьми</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,44.1 L160.0,31.3 L294.0,20.0 L294.0,84 L26.0,84 Z" fill="#a3804a22" stroke="none"/><path d="M26.0,44.1 L160.0,31.3 L294.0,20.0" fill="none" stroke="#a3804a" stroke-width="2.5"/><circle cx="26.0" cy="44.1" r="3.5" fill="#a3804a"/><circle cx="160.0" cy="31.3" r="3.5" fill="#a3804a"/><circle cx="294.0" cy="20.0" r="3.5" fill="#a3804a"/><text x="26.0" y="35.1" font-size="12" text-anchor="middle" fill="#a3804a" font-weight="700">30</text><text x="160.0" y="22.3" font-size="12" text-anchor="middle" fill="#a3804a" font-weight="700">41</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#a3804a" font-weight="700">51</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Главный и быстрее всех растущий драйвер: половину свежих отзывов греет именно встреча с людьми — гидами, фермерами, мастерами. Повторяющаяся формула, которую гости пишут сами, без подсказки — «влюбил(а) в город».</p><div class="quote"><p>«Самой сильной стороной считаем общение с удивительными людьми, которых вы приглашаете в гиды (Анжелика) и участниками маршрута (Медное)! Их увлеченность заражает, восхищает, вызывает огромное уважение!»</p><div class="qmeta">rid=2371 · 2024 · тематическая · возвращенец</div></div><div class="quote"><p>«Незабываемый гид в Старице — Дмитрий Щукин — просто влюбил нас в город и его историю»</p><div class="qmeta">rid=1766 · 2023 · —</div></div></div><div class="driver-card" style="border-top-color:#5b7c8d"><h3>D1 · Познавательная жадность</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,68.9 L160.0,29.7 L294.0,20.0 L294.0,84 L26.0,84 Z" fill="#5b7c8d22" stroke="none"/><path d="M26.0,68.9 L160.0,29.7 L294.0,20.0" fill="none" stroke="#5b7c8d" stroke-width="2.5"/><circle cx="26.0" cy="68.9" r="3.5" fill="#5b7c8d"/><circle cx="160.0" cy="29.7" r="3.5" fill="#5b7c8d"/><circle cx="294.0" cy="20.0" r="3.5" fill="#5b7c8d"/><text x="26.0" y="59.9" font-size="12" text-anchor="middle" fill="#5b7c8d" font-weight="700">5</text><text x="160.0" y="20.7" font-size="12" text-anchor="middle" fill="#5b7c8d" font-weight="700">24</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#5b7c8d" font-weight="700">28</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Самый резкий рост среди всех драйверов — почти с нуля до почти трети свежих отзывов. Гости всё больше ценят насыщенность и глубину — и именно документальную, а не «байки для туристов».</p><div class="quote"><p>«это такое погружение в историю родной страны, Твери, Ржева, Ржевско-Вяземской операции! Получила много информации для размышления и дальнейшего изучения»</p><div class="qmeta">rid=2465 · 2024 · классика-город</div></div><div class="quote"><p>«Очень плотная программа, очень много информации (интересной, развивающей), и даже в дороге был сопровождающий рассказ. Спасибо огромное за эту концентрацию»</p><div class="qmeta">rid=2796 · 2025 · классика-город</div></div></div><div class="driver-card" style="border-top-color:#6f9a7a"><h3>D6 · Доверие, забота, безопасность</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,64.5 L160.0,40.8 L294.0,20.0 L294.0,84 L26.0,84 Z" fill="#6f9a7a22" stroke="none"/><path d="M26.0,64.5 L160.0,40.8 L294.0,20.0" fill="none" stroke="#6f9a7a" stroke-width="2.5"/><circle cx="26.0" cy="64.5" r="3.5" fill="#6f9a7a"/><circle cx="160.0" cy="40.8" r="3.5" fill="#6f9a7a"/><circle cx="294.0" cy="20.0" r="3.5" fill="#6f9a7a"/><text x="26.0" y="55.5" font-size="12" text-anchor="middle" fill="#6f9a7a" font-weight="700">5</text><text x="160.0" y="31.8" font-size="12" text-anchor="middle" fill="#6f9a7a" font-weight="700">13</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#6f9a7a" font-weight="700">20</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Растёт стабильно во всех трёх эпохах. Интересно, что чаще всего звучит не как «всё было идеально», а как «что-то пошло не так — и это разрулили».</p><div class="quote"><p>«Казалось, Торжок обнял, как добрая бабушка долгожданных внучат»</p><div class="qmeta">rid=2296 · 2024 · тематическая · возвращенец</div></div><div class="quote"><p>«Спасибо Анжелике, разрулившей ситуацию с переселением»</p><div class="qmeta">rid=1524 · 2022 · классика-город · возвращенец</div></div></div><div class="driver-card" style="border-top-color:#a1564a"><h3>D5 · Открытие незатоптанного</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,53.7 L160.0,22.4 L294.0,20.0 L294.0,84 L26.0,84 Z" fill="#a1564a22" stroke="none"/><path d="M26.0,53.7 L160.0,22.4 L294.0,20.0" fill="none" stroke="#a1564a" stroke-width="2.5"/><circle cx="26.0" cy="53.7" r="3.5" fill="#a1564a"/><circle cx="160.0" cy="22.4" r="3.5" fill="#a1564a"/><circle cx="294.0" cy="20.0" r="3.5" fill="#a1564a"/><text x="26.0" y="44.7" font-size="12" text-anchor="middle" fill="#a1564a" font-weight="700">6</text><text x="160.0" y="13.4" font-size="12" text-anchor="middle" fill="#a1564a" font-weight="700">13</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#a1564a" font-weight="700">14</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Один из самых «продающих» драйверов — ощущение, что без вас гость никогда бы это не нашёл сам. Растёт, затем выходит на плато — но остаётся заметным.</p><div class="quote"><p>«Спасибо за &quot;изюминки&quot; в Ваших путешествиях в виде интересных, но широко неизвестных музеев»</p><div class="qmeta">rid=2812 · 2025 · — · возвращенец</div></div><div class="quote"><p>«Не знала, что в Твери есть Морозовский городок. Радует, что мы его успели увидеть до реставрации (в изначальном виде)»</p><div class="qmeta">rid=2436 · 2024 · тематическая</div></div></div><div class="driver-card" style="border-top-color:#8a7ba0"><h3>D9 · Совместность</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,75.4 L160.0,20.0 L294.0,24.8 L294.0,84 L26.0,84 Z" fill="#8a7ba022" stroke="none"/><path d="M26.0,75.4 L160.0,20.0 L294.0,24.8" fill="none" stroke="#8a7ba0" stroke-width="2.5"/><circle cx="26.0" cy="75.4" r="3.5" fill="#8a7ba0"/><circle cx="160.0" cy="20.0" r="3.5" fill="#8a7ba0"/><circle cx="294.0" cy="24.8" r="3.5" fill="#8a7ba0"/><text x="26.0" y="66.4" font-size="12" text-anchor="middle" fill="#8a7ba0" font-weight="700">0</text><text x="160.0" y="11.0" font-size="12" text-anchor="middle" fill="#8a7ba0" font-weight="700">5</text><text x="294.0" y="15.8" font-size="12" text-anchor="middle" fill="#8a7ba0" font-weight="700">5</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Маленький, но растущий практически с нуля — группа сама становится частью впечатления, появляется реферальный язык («они уже забронировали...»).</p><div class="quote"><p>«В июне по моей рекомендации в этой же экспедиции были 4 человека, а в этот раз — я с мужем и моя знакомая с дочкой 12 лет. Они уже забронировали Пушкинские горы с Павлом. Это о многом говорит»</p><div class="qmeta">rid=2619 · 2024 · тематическая · возвращенец</div></div><div class="quote"><p>«И девчонки в группе подобрались замечательные... всем было интересно... приятно было общаться, делиться впечатлениями»</p><div class="qmeta">rid=2235 · 2023 · тематическая · возвращенец</div></div></div><div class="driver-card" style="border-top-color:#b08d57"><h3>D3 · Гордость и причастность к корням</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,29.0 L160.0,33.4 L294.0,20.0 L294.0,84 L26.0,84 Z" fill="#b08d5722" stroke="none"/><path d="M26.0,29.0 L160.0,33.4 L294.0,20.0" fill="none" stroke="#b08d57" stroke-width="2.5"/><circle cx="26.0" cy="29.0" r="3.5" fill="#b08d57"/><circle cx="160.0" cy="33.4" r="3.5" fill="#b08d57"/><circle cx="294.0" cy="20.0" r="3.5" fill="#b08d57"/><text x="26.0" y="20.0" font-size="12" text-anchor="middle" fill="#b08d57" font-weight="700">5</text><text x="160.0" y="24.4" font-size="12" text-anchor="middle" fill="#b08d57" font-weight="700">4</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#b08d57" font-weight="700">6</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Малая, но устойчивая тема — личная связь с историей региона, иногда буквально: потомки исторических личностей узнают в рассказе своих предков.</p><div class="quote"><p>«Также личное ей спасибо от внучки архитектора Колли... Наталье Яковлевне было очень приятно услышать, что её деда, Н.Я. Колли, в Твери помнят»</p><div class="qmeta">rid=2191 · 2023 · тематическая</div></div><div class="quote"><p>«существуют такие люди — энтузиасты, благодаря которым сохраняется наша история и не умирают малые города и сёла»</p><div class="qmeta">rid=18 · 2020 · тематическая</div></div></div><div class="driver-card" style="border-top-color:#c9874a"><h3>D8 · Гастро-открытие</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,74.5 L160.0,20.0 L294.0,57.9 L294.0,84 L26.0,84 Z" fill="#c9874a22" stroke="none"/><path d="M26.0,74.5 L160.0,20.0 L294.0,57.9" fill="none" stroke="#c9874a" stroke-width="2.5"/><circle cx="26.0" cy="74.5" r="3.5" fill="#c9874a"/><circle cx="160.0" cy="20.0" r="3.5" fill="#c9874a"/><circle cx="294.0" cy="57.9" r="3.5" fill="#c9874a"/><text x="26.0" y="65.5" font-size="12" text-anchor="middle" fill="#c9874a" font-weight="700">1</text><text x="160.0" y="11.0" font-size="12" text-anchor="middle" fill="#c9874a" font-weight="700">9</text><text x="294.0" y="48.9" font-size="12" text-anchor="middle" fill="#c9874a" font-weight="700">3</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Редкий, но яркий — гастрономия как открытие, а не просто «накормили». Сильнее всего проявляется именно на гастро-маршрутах.</p><div class="quote"><p>«Так легко и вкусно познакомили с татарской кухней, что по приезду домой сразу попробовали сделать ляваш»</p><div class="qmeta">rid=1687 · 2022 · классика-город · возвращенец</div></div><div class="quote"><p>«На выезде сыр — ничего вкуснее не ела за последние пару лет»</p><div class="qmeta">rid=88 · 2020 · классика-город</div></div></div><div class="driver-card" style="border-top-color:#8a6a5a"><h3>D7 · Эстетика боли (амбивалентное)</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,20.0 L160.0,36.1 L294.0,26.2 L294.0,84 L26.0,84 Z" fill="#8a6a5a22" stroke="none"/><path d="M26.0,20.0 L160.0,36.1 L294.0,26.2" fill="none" stroke="#8a6a5a" stroke-width="2.5"/><circle cx="26.0" cy="20.0" r="3.5" fill="#8a6a5a"/><circle cx="160.0" cy="36.1" r="3.5" fill="#8a6a5a"/><circle cx="294.0" cy="26.2" r="3.5" fill="#8a6a5a"/><text x="26.0" y="11.0" font-size="12" text-anchor="middle" fill="#8a6a5a" font-weight="700">4</text><text x="160.0" y="27.1" font-size="12" text-anchor="middle" fill="#8a6a5a" font-weight="700">3</text><text x="294.0" y="17.2" font-size="12" text-anchor="middle" fill="#8a6a5a" font-weight="700">3</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Уникальный и редкий драйвер: красота и грусть одновременно — разруха как часть впечатления, не вопреки ему.</p><div class="quote"><p>«Было малолюдно — и в группе, и вокруг, все оттенки серого присутствовали в пейзаже — очень атмосферная получилась поездка»</p><div class="qmeta">rid=2701 · 2024 · тематическая · возвращенец</div></div><div class="quote"><p>«Дача Рябушинского — боль и чудо соприкосновения с историей»</p><div class="qmeta">rid=356 · 2020 · тематическая</div></div></div><div class="driver-card" style="border-top-color:#9a5a6e"><h3>D10 · Личная трансформация</h3><svg viewBox="0 0 320 100" class="spark" preserveAspectRatio="none"><path d="M26.0,30.4 L160.0,80.0 L294.0,20.0 L294.0,84 L26.0,84 Z" fill="#9a5a6e22" stroke="none"/><path d="M26.0,30.4 L160.0,80.0 L294.0,20.0" fill="none" stroke="#9a5a6e" stroke-width="2.5"/><circle cx="26.0" cy="30.4" r="3.5" fill="#9a5a6e"/><circle cx="160.0" cy="80.0" r="3.5" fill="#9a5a6e"/><circle cx="294.0" cy="20.0" r="3.5" fill="#9a5a6e"/><text x="26.0" y="21.4" font-size="12" text-anchor="middle" fill="#9a5a6e" font-weight="700">2</text><text x="160.0" y="71.0" font-size="12" text-anchor="middle" fill="#9a5a6e" font-weight="700">0</text><text x="294.0" y="11.0" font-size="12" text-anchor="middle" fill="#9a5a6e" font-weight="700">2</text><text x="26.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">19-21</text><text x="160.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">22-23</text><text x="294.0" y="96" font-size="10" text-anchor="middle" fill="#a39a8c">24-25</text></svg><p class="dtext">Редкий и нестабильный, но самые «глубокие» по формулировкам отзывы — материал для заголовков, а не для статистики.</p><div class="quote"><p>«Это действительно заряд эмоций на долгое время! ... Просто бальзам на душу»</p><div class="qmeta">rid=2684 · 2024 · тематическая</div></div><div class="quote"><p>«Я навсегда ваша верная фанатка!»</p><div class="qmeta">rid=99 · 2020 · классика-город · возвращенец</div></div></div></div>
+</div></section>
+
+<section id="portrait">
+  <h2>Портрет гостя: возвращается и сравнивает</h2>
+  <p class="lead">Заметная часть свежих отзывов — от людей, которые были не первый и не пятый раз. Они считают поездки и сравнивают с прошлым опытом — это и комплимент, и индикатор: у них есть с чем сравнивать.</p>
+  <div class="portrait-grid">
+    <div class="portrait-col">
+      <h3>Считают поездки</h3>
+      <div class="quote"><p>«Экспедиция в Торжок очередной раз (уже 17) смогла удивить!!!!»</p><div class="qmeta">rid=2634 · 2024 · —</div></div><div class="quote"><p>«Это моя третья поездка с Вашей командой, благодаря Вам я открыла для себя как шкатулку с забытыми семейными ценностями мир малых городов Поволжья»</p><div class="qmeta">rid=2296 · 2024 · тематическая</div></div><div class="quote"><p>«Мы были с Вами с 2020 года уже в 8 поездках, почти все они — на высоком или очень высоком уровне»</p><div class="qmeta">rid=2208 · 2023 · —</div></div>
+    </div>
+    <div class="portrait-col">
+      <h3>«Как всегда»</h3>
+      <div class="quote"><p>«Гиды как всегда — огнище!»</p><div class="qmeta">rid=2450 · 2024 · классика-город</div></div><div class="quote"><p>«на ферме у Бориса и Залины всегда замечательно и душевно»</p><div class="qmeta">rid=2791 · 2025 · —</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="routes" class="alt"><div class="inner">
+  <h2>Разные маршруты — разные впечатления</h2>
+  <p class="lead">Доля отзывов с темой, нормированная на размер группы маршрутов (классика-город · тематическая · гастро · сплав). Цифры — не рейтинг маршрутов, а указание, какой язык работает где.</p>
+  <div class="rt-grid">
+    <div class="rt-card"><h4>D2 · Встреча с подлинными людьми</h4><div class="rtbar-row"><span class="rtbar-label">классика-город</span><div class="rtbar-track"><div class="rtbar-fill" style="width:72%;background:#5b7c8d"></div></div><span class="rtbar-val">34</span></div><div class="rtbar-row"><span class="rtbar-label">тематическая</span><div class="rtbar-track"><div class="rtbar-fill" style="width:87%;background:#a3804a"></div></div><span class="rtbar-val">42</span></div><div class="rtbar-row"><span class="rtbar-label">гастро</span><div class="rtbar-track"><div class="rtbar-fill" style="width:100%;background:#c9874a"></div></div><span class="rtbar-val">48</span></div><div class="rtbar-row"><span class="rtbar-label">сплав</span><div class="rtbar-track"><div class="rtbar-fill" style="width:96%;background:#6f9a7a"></div></div><span class="rtbar-val">46</span></div></div>
+    <div class="rt-card"><h4>D1 · Познавательная жадность</h4><div class="rtbar-row"><span class="rtbar-label">классика-город</span><div class="rtbar-track"><div class="rtbar-fill" style="width:76%;background:#5b7c8d"></div></div><span class="rtbar-val">15</span></div><div class="rtbar-row"><span class="rtbar-label">тематическая</span><div class="rtbar-track"><div class="rtbar-fill" style="width:100%;background:#a3804a"></div></div><span class="rtbar-val">19</span></div><div class="rtbar-row"><span class="rtbar-label">гастро</span><div class="rtbar-track"><div class="rtbar-fill" style="width:67%;background:#c9874a"></div></div><span class="rtbar-val">13</span></div><div class="rtbar-row"><span class="rtbar-label">сплав</span><div class="rtbar-track"><div class="rtbar-fill" style="width:21%;background:#6f9a7a"></div></div><span class="rtbar-val">4</span></div></div>
+    <div class="rt-card"><h4>D5 · Открытие незатоптанного</h4><div class="rtbar-row"><span class="rtbar-label">классика-город</span><div class="rtbar-track"><div class="rtbar-fill" style="width:66%;background:#5b7c8d"></div></div><span class="rtbar-val">8</span></div><div class="rtbar-row"><span class="rtbar-label">тематическая</span><div class="rtbar-track"><div class="rtbar-fill" style="width:100%;background:#a3804a"></div></div><span class="rtbar-val">12</span></div><div class="rtbar-row"><span class="rtbar-label">гастро</span><div class="rtbar-track"><div class="rtbar-fill" style="width:0%;background:#c9874a"></div></div><span class="rtbar-val">0</span></div><div class="rtbar-row"><span class="rtbar-label">сплав</span><div class="rtbar-track"><div class="rtbar-fill" style="width:67%;background:#6f9a7a"></div></div><span class="rtbar-val">8</span></div></div>
+    <div class="rt-card"><h4>D8 · Гастро-открытие</h4><div class="rtbar-row"><span class="rtbar-label">классика-город</span><div class="rtbar-track"><div class="rtbar-fill" style="width:15%;background:#5b7c8d"></div></div><span class="rtbar-val">3</span></div><div class="rtbar-row"><span class="rtbar-label">тематическая</span><div class="rtbar-track"><div class="rtbar-fill" style="width:5%;background:#a3804a"></div></div><span class="rtbar-val">1</span></div><div class="rtbar-row"><span class="rtbar-label">гастро</span><div class="rtbar-track"><div class="rtbar-fill" style="width:100%;background:#c9874a"></div></div><span class="rtbar-val">17</span></div><div class="rtbar-row"><span class="rtbar-label">сплав</span><div class="rtbar-track"><div class="rtbar-fill" style="width:48%;background:#6f9a7a"></div></div><span class="rtbar-val">8</span></div></div>
+    <div class="rt-card"><h4>B6 · Скучный местный гид (боль)</h4><div class="rtbar-row"><span class="rtbar-label">классика-город</span><div class="rtbar-track"><div class="rtbar-fill" style="width:100%;background:#5b7c8d"></div></div><span class="rtbar-val">24</span></div><div class="rtbar-row"><span class="rtbar-label">тематическая</span><div class="rtbar-track"><div class="rtbar-fill" style="width:55%;background:#a3804a"></div></div><span class="rtbar-val">13</span></div><div class="rtbar-row"><span class="rtbar-label">гастро</span><div class="rtbar-track"><div class="rtbar-fill" style="width:91%;background:#c9874a"></div></div><span class="rtbar-val">22</span></div><div class="rtbar-row"><span class="rtbar-label">сплав</span><div class="rtbar-track"><div class="rtbar-fill" style="width:69%;background:#6f9a7a"></div></div><span class="rtbar-val">17</span></div></div>
+    <div class="rt-card"><h4>B7 · Информационный перегруз (боль)</h4><div class="rtbar-row"><span class="rtbar-label">классика-город</span><div class="rtbar-track"><div class="rtbar-fill" style="width:85%;background:#5b7c8d"></div></div><span class="rtbar-val">18</span></div><div class="rtbar-row"><span class="rtbar-label">тематическая</span><div class="rtbar-track"><div class="rtbar-fill" style="width:65%;background:#a3804a"></div></div><span class="rtbar-val">14</span></div><div class="rtbar-row"><span class="rtbar-label">гастро</span><div class="rtbar-track"><div class="rtbar-fill" style="width:100%;background:#c9874a"></div></div><span class="rtbar-val">22</span></div><div class="rtbar-row"><span class="rtbar-label">сплав</span><div class="rtbar-track"><div class="rtbar-fill" style="width:38%;background:#6f9a7a"></div></div><span class="rtbar-val">8</span></div></div>
+  </div>
+  <p class="rt-note">Гастро-открытие (D8) сильнее всего звучит именно на гастро- и классических городских маршрутах — ожидаемо. Интереснее то, что познавательная жадность (D1) не привязана к одному типу маршрута — она растёт везде, то есть это не свойство конкретной программы, а сдвиг в том, чего гости вообще ждут от поездки.</p>
+</div></section>
+
+<section id="rare">
+  <h2>Редкие находки: фразы, которые запоминаются</h2>
+  <p class="lead">Это не статистика — это отдельные формулировки, которые встретились один-два раза, но настолько точные, что заслуживают отдельной витрины.</p>
+  <div class="cards-row"><div class="postcard"><p>«Казалось, Торжок обнял, как добрая бабушка долгожданных внучат»</p><div class="qmeta">rid=2296 · 2024 · тематическая, возвращенец</div></div><div class="postcard"><p>«Провинция! Я люблю это слово!»</p><div class="qmeta">rid=365 · 2020 · тематическая</div></div><div class="postcard"><p>«Виктора я вижу уже не первый раз, это вообще не просто водитель — это, я считаю, &quot;визитная карточка&quot; всей фирмы»</p><div class="qmeta">rid=1674 · 2022 · классика-город, возвращенец</div></div><div class="postcard"><p>«Наталья Сарафанова — это ж космос, ради неё одной можно приехать в Торжок»</p><div class="qmeta">rid=363 · 2020 · классика-город</div></div><div class="postcard"><p>«А Лемешевский тур — вообще уникальная музыкальная экспедиция, в которой должен побывать каждый любитель музыки, а уж для профессионалов это вообще must see!»</p><div class="qmeta">rid=2485 · 2024 · тематическая, возвращенец</div></div><div class="postcard"><p>«Это моя третья поездка с Вашей командой, благодаря Вам я открыла для себя как шкатулку с забытыми семейными ценностями мир малых городов Поволжья»</p><div class="qmeta">rid=2296 · 2024 · тематическая, возвращенец</div></div></div>
+</section>
+
+<section id="caution" class="alt"><div class="inner">
+  <h2>На что смотреть аккуратнее</h2>
+  <p class="lead">Без цитат — только то, что видно по динамике за пять лет. Сгруппировано не по теме, а по тренду: что давно и стабильно, что улучшилось, что растёт сейчас, а что без явного направления.</p>
+  <div class="caution-group caution-red"><h3><span class="dot"></span>Стабильные узкие места</h3><div class="caution-item"><div class="citem-name">B6 · Скучный местный экскурсовод (на месте)</div><div class="citem-text">Главная боль всего корпуса во все три эпохи. Это прямое зеркало похвалы T2: там, где локального гида хвалят за «огонь», здесь ругают за заученность. Похоже, это не «плохой объект», а разрыв уровня внутри одной поездки между проектным гидом и местным — и этот разрыв особенно заметен именно потому, что проектный гид настолько силён.</div></div><div class="caution-item"><div class="citem-name">B7 · Информационный перегруз / мало свободного времени</div><div class="citem-text">Прямой антагонист главной растущей силы — познавательной жадности (D1). Для одних плотная программа — «концентрация, спасибо», для других — «ментальных сил не осталось». Похоже, дело не в среднем объёме программы, а в её неоднородности и подгонке темпа под конкретную группу.</div></div></div><div class="caution-group caution-green"><h3><span class="dot"></span>Заметно улучшилось</h3><div class="caution-item"><div class="citem-name">B2 · Несоответствие заявленной программе</div><div class="citem-text">Самый обнадёживающий тренд во всём негативном блоке: резкий спад после пика 2022-2023. Каждая такая жалоба — конкретный случай «обещали X, получили Y», и таких случаев становится заметно меньше.</div></div><div class="caution-item"><div class="citem-name">B8 · Слишком дальняя дорога</div><div class="citem-text">Почти исчезла на свежем слое — раньше была заметной болью («один из всего двух дней — просто мимо»), сейчас практически не встречается.</div></div></div><div class="caution-group caution-amber"><h3><span class="dot"></span>Растёт на свежем слое</h3><div class="caution-item"><div class="citem-name">B15 · Информирование заранее</div><div class="citem-text">Самый резкий рост среди всех негативных кодов — и единственная боль, которая решается текстом, а не операцией. Все формулировки гостей звучат конструктивно — как готовые пункты чек-листа предотъездного письма (дресс-код для монастырей, расписание остановок на питание, особенности номеров).</div></div><div class="caution-item"><div class="citem-name">B10 · Сервис и коммуникации с компанией</div><div class="citem-text">Растёт, особенно заметно для постоянных гостей — у них есть с чем сравнивать («раньше был живой менеджер»). Один из отзывов прямо называет причину — переход на автоматизированный сервис.</div></div><div class="caution-item"><div class="citem-name">B1 · Транспорт и рассадка</div><div class="citem-text">Рост на свежем слое — конкретика про духоту, рассадку, «не для туристов» в автобусе.</div></div><div class="caution-item"><div class="citem-name">B5 · Размещение</div><div class="citem-text">Выросла и держится на новом уровне — замены отелей, шум, чистота.</div></div></div><div class="caution-group caution-grey"><h3><span class="dot"></span>Волатильно, без явного тренда</h3><div class="caution-item"><div class="citem-name">B4 · Питание</div><div class="citem-text">Растёт плавно и остаётся самой «сравнительной» болью — почти всегда формулируется через «хуже, чем обычно у вас».</div></div><div class="caution-item"><div class="citem-name">B3 · Фотограф</div><div class="citem-text">Единственная тема, где критика системно превышает похвалу — пик в 2022-2023, заметный спад, но выше базового уровня 2019-2021.</div></div><div class="caution-item"><div class="citem-name">B9 · Темп для разных гостей в одной группе</div><div class="citem-text">Маленький объём, но потенциально показывает реальный конфликт ожиданий внутри одной группы (разный темп нужен разным людям).</div></div></div>
+</div></section>
+
+<footer>
+  Источник: ручная разметка ~500 отзывов из формы обратной связи torzhok.me, 2019–2025.
+  Подробности и методология — в <a href="01_фаза1_извлечение.md">01_фаза1_извлечение.md</a> и <a href="02_фаза1_разметка.csv">02_фаза1_разметка.csv</a>.
+</footer>
+
+</body>
+</html>
